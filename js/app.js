@@ -107,7 +107,6 @@
           "AKBAR EXPRESS — Corporate Verification Record",
           "Legal Status: Limited Company (Companies Act, Act XVIII of 1994)",
           "Incorporation No.: C-161464/2017",
-          "Entity Reference / ID: 731974010",
           "Incorporation Date: 9 February 2017 (Dhaka, Bangladesh)",
           "Certificate Issue No.: 154759 (Dated 13/02/2017)",
           "Issuing Authority: Registrar of Joint Stock Companies and Firms (RJSC), Bangladesh",
@@ -280,7 +279,7 @@
       const stamp = new Date().toISOString().slice(0, 10);
       const refId = `AE-${Math.floor(1000 + Math.random() * 9000)}`;
       const brief = [
-        `TO: AKBAR EXPRESS (Reg. C-161464/2017 | Entity Ref. 731974010)`,
+        `TO: AKBAR EXPRESS (Reg. C-161464/2017)`,
         `OFFICE: 762/781 Iqbal Road, Fisharighat, Kotwali, Chattogram 4000, Bangladesh`,
         `INQUIRY REF: ${refId} | DATE: ${stamp}`,
         `------------------------------------------------------------`,
