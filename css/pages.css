@@ -1,0 +1,980 @@
+/* ==========================================================================
+   AKBAR EXPRESS — Page-Specific Notion Modular Components
+   ========================================================================== */
+
+/* Hero Layout */
+.hero {
+  padding-top: var(--tds-space-16);
+  padding-bottom: var(--tds-space-16);
+  border-bottom: 1px solid var(--tds-border-subtle);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: var(--tds-space-12);
+  align-items: start;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tds-space-5);
+}
+
+.hero__meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.hero__actions {
+  margin-top: var(--tds-space-2);
+}
+
+.hero__footnote {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--tds-space-6);
+  padding-top: var(--tds-space-5);
+  margin-top: var(--tds-space-2);
+  border-top: 1px solid var(--tds-border-subtle);
+}
+
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.hero-stat__label {
+  font-family: var(--tds-font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--tds-text-muted);
+}
+
+.hero-stat__value {
+  font-size: var(--tds-text-sm);
+  font-weight: 600;
+  color: var(--tds-text-primary);
+}
+
+/* Notion Page Properties Card */
+.entity-card {
+  background-color: var(--tds-bg-canvas);
+  border: 1px solid var(--tds-border-default);
+  border-radius: var(--tds-radius-md);
+  box-shadow: var(--tds-shadow-sm);
+  overflow: hidden;
+}
+
+.entity-card__bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tds-space-3);
+  padding: 0.7rem var(--tds-space-4);
+  background-color: var(--tds-bg-subtle);
+  border-bottom: 1px solid var(--tds-border-subtle);
+}
+
+.entity-card__title {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--tds-font-mono);
+  font-size: var(--tds-text-xs);
+  font-weight: 500;
+  color: var(--tds-text-secondary);
+}
+
+.entity-card__body {
+  padding: var(--tds-space-4);
+}
+
+/* Property Table (Notion Page Properties) */
+.prop-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.prop-row {
+  display: grid;
+  grid-template-columns: 142px minmax(0, 1fr);
+  gap: var(--tds-space-3);
+  align-items: start;
+  padding-block: 0.65rem;
+  border-bottom: 1px solid var(--tds-border-subtle);
+}
+
+.prop-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.prop-row:first-child {
+  padding-top: 0;
+}
+
+.prop-row__key {
+  font-size: var(--tds-text-xs);
+  font-weight: 500;
+  color: var(--tds-text-muted);
+  padding-top: 0.12rem;
+}
+
+.prop-row__val {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--tds-space-2);
+  font-size: var(--tds-text-sm);
+  font-weight: 500;
+  color: var(--tds-text-primary);
+  word-break: break-word;
+}
+
+.entity-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tds-space-3);
+  padding: 0.75rem var(--tds-space-4);
+  background-color: var(--tds-bg-subtle);
+  border-top: 1px solid var(--tds-border-subtle);
+  font-size: var(--tds-text-xs);
+  color: var(--tds-text-muted);
+}
+
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+  color: var(--tds-text-primary);
+}
+
+.link-arrow:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Hairline Architectural Pillars Grid */
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border: 1px solid var(--tds-border-subtle);
+  border-radius: var(--tds-radius-md);
+  background-color: var(--tds-bg-canvas);
+  overflow: hidden;
+}
+
+.pillar-cell {
+  padding: var(--tds-space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--tds-space-3);
+  border-bottom: 1px solid var(--tds-border-subtle);
+  border-right: 1px solid var(--tds-border-subtle);
+  transition: background-color var(--tds-duration-fast) var(--tds-ease);
+}
+
+.pillar-cell:nth-child(2n) {
+  border-right: none;
+}
+
+.pillar-cell:nth-last-child(-n + 2) {
+  border-bottom: none;
+}
+
+.pillar-cell:hover {
+  background-color: var(--tds-bg-subtle);
+}
+
+.pillar-cell__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tds-space-3);
+  margin-bottom: var(--tds-space-1);
+}
+
+.pillar-cell__icon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--tds-radius-sm);
+  border: 1px solid var(--tds-border-subtle);
+  background-color: var(--tds-bg-subtle);
+  color: var(--tds-text-primary);
+}
+
+.pillar-cell__index {
+  font-family: var(--tds-font-mono);
+  font-size: var(--tds-text-xs);
+  color: var(--tds-text-muted);
+}
+
+/* Notion Interactive Workspace Frame (Tabs) */
+.workspace-frame {
+  border: 1px solid var(--tds-border-default);
+  border-radius: var(--tds-radius-md);
+  background-color: var(--tds-bg-canvas);
+  box-shadow: var(--tds-shadow-sm);
+  overflow: hidden;
+}
+
+.workspace-frame__chrome {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tds-space-3);
+  padding: 0.75rem var(--tds-space-5);
+  background-color: var(--tds-bg-subtle);
+  border-bottom: 1px solid var(--tds-border-subtle);
+}
+
+.workspace-frame__path {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--tds-font-mono);
+  font-size: var(--tds-text-xs);
+  color: var(--tds-text-secondary);
+}
+
+.tab-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  padding: 0.25rem;
+  background-color: var(--tds-bg-muted);
+  border-radius: var(--tds-radius-sm);
+  border: 1px solid var(--tds-border-subtle);
+}
+
+.tab-btn {
+  padding: 0.35rem 0.75rem;
+  border: none;
+  border-radius: var(--tds-radius-xs);
+  background: transparent;
+  font-size: var(--tds-text-xs);
+  font-weight: 500;
+  color: var(--tds-text-secondary);
+  transition: background-color var(--tds-duration-fast) var(--tds-ease),
+    color var(--tds-duration-fast) var(--tds-ease);
+}
+
+.tab-btn:hover {
+  color: var(--tds-text-primary);
+}
+
+.tab-btn[aria-selected="true"] {
+  background-color: var(--tds-bg-canvas);
+  color: var(--tds-text-primary);
+  font-weight: 600;
+  box-shadow: var(--tds-shadow-xs);
+}
+
+.tab-panel {
+  padding: var(--tds-space-6);
+}
+
+.tab-panel[hidden] {
+  display: none;
+}
+
+.panel-split {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: var(--tds-space-8);
+  align-items: start;
+}
+
+.kv-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--tds-space-4);
+}
+
+.kv-box {
+  padding: var(--tds-space-4);
+  border: 1px solid var(--tds-border-subtle);
+  border-radius: var(--tds-radius-sm);
+  background-color: var(--tds-bg-subtle);
+}
+
+.kv-box__label {
+  font-family: var(--tds-font-mono);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--tds-text-muted);
+  margin-bottom: 0.3rem;
+}
+
+.kv-box__val {
+  font-size: var(--tds-text-sm);
+  font-weight: 600;
+  color: var(--tds-text-primary);
+  word-break: break-word;
+}
+
+/* Inverted Monochrome Band */
+.band-inverse {
+  background-color: var(--tds-bg-inverse);
+  color: var(--tds-text-inverse);
+  padding-block: var(--tds-space-16);
+}
+
+.band-inverse h2,
+.band-inverse h3 {
+  color: var(--tds-text-inverse);
+}
+
+.band-inverse .eyebrow {
+  color: var(--tds-text-inverse-muted);
+}
+
+.inverse-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: var(--tds-space-10);
+  align-items: center;
+}
+
+.inverse-specs {
+  border: 1px solid var(--tds-border-inverse);
+  border-radius: var(--tds-radius-md);
+  background-color: var(--tds-bg-inverse-elevated);
+}
+
+.inverse-spec-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--tds-space-4);
+  padding: 0.9rem var(--tds-space-5);
+  border-bottom: 1px solid var(--tds-border-inverse);
+  font-size: var(--tds-text-sm);
+}
+
+.inverse-spec-row:last-child {
+  border-bottom: none;
+}
+
+.inverse-spec-row span:first-child {
+  color: var(--tds-text-inverse-muted);
+}
+
+.inverse-spec-row span:last-child {
+  font-weight: 600;
+  text-align: right;
+}
+
+/* Notion Toggle Accordions */
+.toggle-list {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--tds-border-subtle);
+  border-radius: var(--tds-radius-md);
+  overflow: hidden;
+}
+
+.toggle-item {
+  border-bottom: 1px solid var(--tds-border-subtle);
+  background-color: var(--tds-bg-canvas);
+}
+
+.toggle-item:last-child {
+  border-bottom: none;
+}
+
+.toggle-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: var(--tds-space-4) var(--tds-space-5);
+  border: none;
+  background: transparent;
+  text-align: left;
+  font-size: var(--tds-text-base);
+  font-weight: 550;
+  color: var(--tds-text-primary);
+  transition: background-color var(--tds-duration-fast) var(--tds-ease);
+}
+
+.toggle-trigger:hover {
+  background-color: var(--tds-bg-subtle);
+}
+
+.toggle-chevron {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  color: var(--tds-text-muted);
+  transition: transform var(--tds-duration-fast) var(--tds-ease);
+}
+
+.toggle-trigger[aria-expanded="true"] .toggle-chevron {
+  transform: rotate(90deg);
+  color: var(--tds-text-primary);
+}
+
+.toggle-content {
+  padding: 0 var(--tds-space-5) var(--tds-space-5) calc(var(--tds-space-5) + 16px + 0.75rem);
+  font-size: var(--tds-text-sm);
+  line-height: 1.65;
+  color: var(--tds-text-secondary);
+}
+
+.toggle-content[hidden] {
+  display: none;
+}
+
+/* Page Intro Header (Subpages) */
+.page-hero {
+  padding-top: var(--tds-space-12);
+  padding-bottom: var(--tds-space-10);
+  border-bottom: 1px solid var(--tds-border-subtle);
+  background-color: var(--tds-bg-canvas);
+}
+
+.page-hero__inner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tds-space-4);
+  max-width: 46rem;
+}
+
+/* Services Database Toolbar & Views */
+.view-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tds-space-4);
+  margin-bottom: var(--tds-space-6);
+  padding-bottom: var(--tds-space-4);
+  border-bottom: 1px solid var(--tds-border-subtle);
+}
+
+.filter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.filter-pill {
+  padding: 0.38rem 0.8rem;
+  border-radius: var(--tds-radius-sm);
+  border: 1px solid var(--tds-border-subtle);
+  background-color: var(--tds-bg-canvas);
+  font-size: var(--tds-text-xs);
+  font-weight: 500;
+  color: var(--tds-text-secondary);
+  transition: all var(--tds-duration-fast) var(--tds-ease);
+}
+
+.filter-pill:hover {
+  background-color: var(--tds-bg-subtle);
+  color: var(--tds-text-primary);
+}
+
+.filter-pill.is-active {
+  background-color: var(--tds-bg-inverse);
+  border-color: var(--tds-bg-inverse);
+  color: var(--tds-text-inverse);
+}
+
+.view-switcher {
+  display: inline-flex;
+  padding: 0.2rem;
+  background-color: var(--tds-bg-muted);
+  border: 1px solid var(--tds-border-subtle);
+  border-radius: var(--tds-radius-sm);
+}
+
+.view-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.32rem 0.7rem;
+  border: none;
+  border-radius: var(--tds-radius-xs);
+  background: transparent;
+  font-size: var(--tds-text-xs);
+  font-weight: 500;
+  color: var(--tds-text-secondary);
+}
+
+.view-btn.is-active {
+  background-color: var(--tds-bg-canvas);
+  color: var(--tds-text-primary);
+  box-shadow: var(--tds-shadow-xs);
+}
+
+.service-board {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--tds-space-5);
+}
+
+.service-board[hidden],
+.service-table-wrap[hidden] {
+  display: none;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--tds-space-5);
+  padding: var(--tds-space-6);
+  border: 1px solid var(--tds-border-subtle);
+  border-radius: var(--tds-radius-md);
+  background-color: var(--tds-bg-canvas);
+  transition: border-color var(--tds-duration-fast) var(--tds-ease),
+    box-shadow var(--tds-duration-fast) var(--tds-ease);
+}
+
+.service-card:hover {
+  border-color: var(--tds-border-default);
+  box-shadow: var(--tds-shadow-sm);
+}
+
+.service-card[hidden] {
+  display: none;
+}
+
+.service-card__top {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tds-space-3);
+}
+
+.service-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tds-space-2);
+}
+
+.service-card__list {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: var(--tds-text-sm);
+  color: var(--tds-text-secondary);
+}
+
+.service-card__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tds-space-3);
+  padding-top: var(--tds-space-4);
+  border-top: 1px solid var(--tds-border-subtle);
+}
+
+/* Notion Database Table View */
+.service-table-wrap {
+  border: 1px solid var(--tds-border-default);
+  border-radius: var(--tds-radius-md);
+  overflow-x: auto;
+  background-color: var(--tds-bg-canvas);
+}
+
+.db-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--tds-text-sm);
+}
+
+.db-table th {
+  padding: 0.75rem var(--tds-space-4);
+  background-color: var(--tds-bg-subtle);
+  border-bottom: 1px solid var(--tds-border-default);
+  font-family: var(--tds-font-mono);
+  font-size: var(--tds-text-xs);
+  font-weight: 500;
+  color: var(--tds-text-muted);
+  white-space: nowrap;
+}
+
+.db-table td {
+  padding: 0.9rem var(--tds-space-4);
+  border-bottom: 1px solid var(--tds-border-subtle);
+  vertical-align: top;
+  color: var(--tds-text-secondary);
+}
+
+.db-table tr:last-child td {
+  border-bottom: none;
+}
+
+.db-table tr[hidden] {
+  display: none;
+}
+
+.db-table td:first-child {
+  font-weight: 600;
+  color: var(--tds-text-primary);
+}
+
+/* Process Workflow Steps */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--tds-space-5);
+}
+
+.process-step {
+  padding: var(--tds-space-5);
+  border: 1px solid var(--tds-border-subtle);
+  border-radius: var(--tds-radius-md);
+  background-color: var(--tds-bg-canvas);
+  display: flex;
+  flex-direction: column;
+  gap: var(--tds-space-2);
+}
+
+.process-step__num {
+  font-family: var(--tds-font-mono);
+  font-size: var(--tds-text-xs);
+  color: var(--tds-text-muted);
+}
+
+/* Credentials & Certificate Layout */
+.credentials-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: var(--tds-space-10);
+  align-items: start;
+}
+
+.spec-sheet {
+  border: 1px solid var(--tds-border-default);
+  border-radius: var(--tds-radius-md);
+  overflow: hidden;
+  background-color: var(--tds-bg-canvas);
+}
+
+.spec-sheet__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tds-space-3);
+  padding: var(--tds-space-4) var(--tds-space-5);
+  background-color: var(--tds-bg-subtle);
+  border-bottom: 1px solid var(--tds-border-subtle);
+}
+
+.spec-sheet__rows {
+  display: flex;
+  flex-direction: column;
+}
+
+.spec-row {
+  display: grid;
+  grid-template-columns: 205px minmax(0, 1fr);
+  gap: var(--tds-space-4);
+  padding: 0.85rem var(--tds-space-5);
+  border-bottom: 1px solid var(--tds-border-subtle);
+  align-items: start;
+}
+
+.spec-row:last-child {
+  border-bottom: none;
+}
+
+.spec-row__label {
+  font-size: var(--tds-text-xs);
+  font-weight: 500;
+  color: var(--tds-text-muted);
+}
+
+.spec-row__value {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tds-space-3);
+  font-size: var(--tds-text-sm);
+  font-weight: 500;
+  color: var(--tds-text-primary);
+}
+
+/* Certificate Facsimile Card */
+.cert-facsimile {
+  border: 2px solid var(--tds-border-strong);
+  border-radius: var(--tds-radius-xs);
+  padding: 5px;
+  background-color: var(--tds-bg-canvas);
+  box-shadow: var(--tds-shadow-sm);
+}
+
+.cert-facsimile__inner {
+  border: 1px solid var(--tds-border-default);
+  padding: var(--tds-space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--tds-space-4);
+}
+
+.cert-facsimile__top {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--tds-space-2);
+  font-family: var(--tds-font-mono);
+  font-size: 0.7rem;
+  color: var(--tds-text-muted);
+  border-bottom: 1px solid var(--tds-border-subtle);
+  padding-bottom: var(--tds-space-3);
+}
+
+.cert-facsimile__title {
+  text-align: center;
+  font-size: var(--tds-text-lg);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.cert-facsimile__subtitle {
+  text-align: center;
+  font-size: var(--tds-text-xs);
+  color: var(--tds-text-muted);
+}
+
+.cert-facsimile__no {
+  text-align: center;
+  padding: 0.45rem 0.75rem;
+  background-color: var(--tds-bg-subtle);
+  border: 1px solid var(--tds-border-subtle);
+  border-radius: var(--tds-radius-xs);
+  font-family: var(--tds-font-mono);
+  font-size: var(--tds-text-sm);
+  font-weight: 600;
+}
+
+.cert-facsimile__excerpt {
+  font-size: var(--tds-text-sm);
+  line-height: 1.7;
+  color: var(--tds-text-secondary);
+}
+
+.cert-facsimile__sign {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: var(--tds-space-4);
+  padding-top: var(--tds-space-4);
+  border-top: 1px solid var(--tds-border-subtle);
+  font-size: var(--tds-text-xs);
+  color: var(--tds-text-muted);
+}
+
+/* Contact Page & Form */
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: var(--tds-space-10);
+  align-items: start;
+}
+
+.directory-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--tds-space-5);
+}
+
+.info-card {
+  padding: var(--tds-space-5);
+  border: 1px solid var(--tds-border-subtle);
+  border-radius: var(--tds-radius-md);
+  background-color: var(--tds-bg-canvas);
+  display: flex;
+  flex-direction: column;
+  gap: var(--tds-space-3);
+}
+
+.form-card {
+  padding: var(--tds-space-6);
+  border: 1px solid var(--tds-border-default);
+  border-radius: var(--tds-radius-md);
+  background-color: var(--tds-bg-canvas);
+  box-shadow: var(--tds-shadow-xs);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--tds-space-4);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.field--full {
+  grid-column: 1 / -1;
+}
+
+.field__label {
+  font-size: var(--tds-text-xs);
+  font-weight: 600;
+  color: var(--tds-text-primary);
+}
+
+.field__input,
+.field__select,
+.field__textarea {
+  width: 100%;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--tds-border-default);
+  border-radius: var(--tds-radius-sm);
+  background-color: var(--tds-bg-canvas);
+  font-size: var(--tds-text-sm);
+  color: var(--tds-text-primary);
+  transition: border-color var(--tds-duration-fast) var(--tds-ease),
+    background-color var(--tds-duration-fast) var(--tds-ease);
+}
+
+.field__input:hover,
+.field__select:hover,
+.field__textarea:hover {
+  border-color: #b8b8b2;
+}
+
+.field__input:focus,
+.field__select:focus,
+.field__textarea:focus {
+  outline: none;
+  border-color: var(--tds-border-strong);
+  background-color: var(--tds-bg-canvas);
+}
+
+.field__input[aria-invalid="true"],
+.field__textarea[aria-invalid="true"] {
+  border-color: var(--tds-border-strong);
+  background-color: var(--tds-bg-subtle);
+}
+
+.field__error {
+  font-size: var(--tds-text-xs);
+  color: var(--tds-text-primary);
+  font-weight: 500;
+  min-height: 1em;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--tds-space-3);
+  margin-top: var(--tds-space-5);
+}
+
+.inquiry-result {
+  margin-top: var(--tds-space-5);
+  padding: var(--tds-space-5);
+  border: 1px solid var(--tds-border-strong);
+  border-radius: var(--tds-radius-md);
+  background-color: var(--tds-bg-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: var(--tds-space-3);
+}
+
+.inquiry-result[hidden] {
+  display: none;
+}
+
+.inquiry-result pre {
+  margin: 0;
+  padding: var(--tds-space-3);
+  background-color: var(--tds-bg-canvas);
+  border: 1px solid var(--tds-border-subtle);
+  border-radius: var(--tds-radius-xs);
+  font-family: var(--tds-font-mono);
+  font-size: var(--tds-text-xs);
+  line-height: 1.55;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* 404 Page */
+.error-state {
+  min-height: 62vh;
+  display: flex;
+  align-items: center;
+}
+
+.error-state__box {
+  max-width: 34rem;
+  display: flex;
+  flex-direction: column;
+  gap: var(--tds-space-4);
+}
+
+/* Responsive Adjustments */
+@media (max-width: 960px) {
+  .hero-grid,
+  .panel-split,
+  .inverse-grid,
+  .credentials-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: var(--tds-space-10);
+    padding-bottom: var(--tds-space-12);
+  }
+
+  .pillars-grid,
+  .service-board,
+  .kv-grid,
+  .form-grid,
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pillar-cell {
+    border-right: none;
+    padding: var(--tds-space-6);
+  }
+
+  .pillar-cell:nth-last-child(-n + 2) {
+    border-bottom: 1px solid var(--tds-border-subtle);
+  }
+
+  .pillar-cell:last-child {
+    border-bottom: none;
+  }
+
+  .prop-row,
+  .spec-row {
+    grid-template-columns: 1fr;
+    gap: 0.25rem;
+  }
+}
+

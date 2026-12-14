@@ -1,0 +1,17 @@
+{
+  "name": "AKBAR EXPRESS",
+  "short_name": "AKBAR EXPRESS",
+  "description": "AKBAR EXPRESS — Incorporated corporate entity in Chattogram, Bangladesh (Reg. No. C-161464/2017).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
